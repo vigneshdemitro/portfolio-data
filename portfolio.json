@@ -64,7 +64,7 @@
     {
       "title": "JLB Constructions",
       "summary": "A professional portfolio for a construction company.",
-      "description": "A professional portfolio for a construction company.",
+      "description": "",
       "technologies": ["React", "TypeScript", "Tailwind CSS"],
       "githubUrl": "https://github.com/vigneshdemitro/jlb-constructions",
       "liveUrl": "http://vigneshdemitro.github.io/jlb-constructions/"
@@ -72,7 +72,7 @@
     {
       "title": "Kattida Stealth Mode",
       "summary": "A construction application tracker.",
-      "description": "A construction application tracker.",
+      "description": "Kattida Stealth Mode is a construction application tracker that allows users to track the progress of their construction projects in real-time. It provides features such as project status updates, task management, and team collaboration.",
       "technologies": ["React", "TypeScript", "Node.js"],
       "githubUrl": "https://github.com/vigneshdemitro/kattida-stealth-mode",
       "liveUrl": "https://kattida-app.vigneshdemitro.work/"
