@@ -24,6 +24,7 @@
       "I am a Senior Full Stack Engineer with {{totalYears}}+ years in engineering and {{softwareYears}}+ years in software — specialising in Guidewire Jutro, the enterprise-grade design system powering modern insurance platforms. I build production-grade applications across the full stack, and have developed deep expertise in Guidewire's component architecture, configuration patterns, and the nuances of delivering at enterprise scale. Through deliberate AI exploration — including spec-driven development with Claude Code — I have learnt to translate requirements directly into working, production-ready code faster, write cleaner architecture, and reach solutions I wouldn't have found alone.",
       "Beyond code, I am engaged in the Toastmasters community — serving as Registration Chair for the Illuminate 2024 Semi Annual Conference and receiving the Contributor Award from Wake-Up Chennai Toastmasters Club. I believe the same discipline that makes a good speaker makes a good engineer: clarity, preparation, and the courage to iterate.",
       "Away from the keyboard, I am an automobile enthusiast who geeks out over engineering and design, an architecture aficionado who finds inspiration in how spaces are crafted, and a DIY freak who believes the best way to understand something is to build it yourself.",
+      "Recently, I've become a passionate enthusiast of the Electric Vehicle (EV) ecosystem and sustainable energy. I'm diving deep into EV architecture, charging infrastructure, and the innovations driving the transition to a sustainable energy future.",
       "Engineering Methodology: The \"Triple-Spec\" Pipeline\nTo ensure 100% alignment between stakeholder requirements and production-ready code, I implemented an AI-First Spec-Driven Development (SDD) workflow. This eliminated \"hallucination\" and technical debt by enforcing a three-stage gated process:\n\nRequirements.md: Captured the business logic and \"Why\" of the feature (Product-led).\nDesign.md: Translated requirements into technical blueprints, including API contracts, database schemas, and multi-tenant isolation logic.\nTask.md: Decomposed the design into granular, executable engineering tasks for the AI to execute.\nImpact: This workflow allowed me to act as a \"Force Multiplier,\" using Claude to accelerate the implementation of 4 major modules while maintaining a strict, human-verified \"Source of Truth\" for every architectural decision."
     ]
   },
@@ -110,7 +111,7 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-11-30",
+    "lastUpdated": "2026-12-01",
     "siteTitle": "Vigneshwar Pasupathi — Full Stack Engineer",
     "siteDescription": "Portfolio of Vigneshwar Pasupathi, Senior Full Stack Engineer with 6+ years of experience in React, Node.js, and PostgreSQL."
   }
