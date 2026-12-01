@@ -44,6 +44,8 @@
     { "name": "Guidewire Jutro", "level": 65, "category": "Frontend" },
     { "name": "Claude Code", "level": 60, "category": "AI Tools" },
     { "name": "AI Spec Driven Development", "level": 80, "category": "AI Tools" },
+    { "name": "OpenCode", "level": 60, "category": "AI Tools" },
+    { "name": "Local Models", "level": 40, "category": "AI Tools" },
     { "name": "Git", "level": 90, "category": "Version Control" },
     { "name": "GitHub Desktop", "level": 80, "category": "Version Control" },
     { "name": "REST API", "level": 85, "category": "Backend" },
